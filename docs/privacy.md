@@ -1,8 +1,8 @@
-# [Bot Name] Privacy Policy
+# Nao Privacy Policy
 
 Last updated: Thursday, December 17th
 
-This policy explains what data [Bot Name] ("the Bot") collects and how
+This policy explains what data Nao ("the Bot") collects and how
 it is used.
 
 ## 1. Data we collect
