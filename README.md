@@ -1,0 +1,1 @@
+A fan-made Discord bot for Mabinogi (global). It posts patch and event updates, shows and converts Erinn time, sends reminders, tracks daily and weekly resets, and displays a weekly calendar with the perks for each day.
